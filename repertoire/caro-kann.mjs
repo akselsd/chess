@@ -355,10 +355,10 @@ export default {
       Bxf3: 'You give White the bishop pair for nothing. In this open-ish position the unopposed light-squared bishop will be annoying for the rest of the game. Just step back.',
     },
     'e4 c6 Nc3 d5 Nf3': {
-      dxe4: 'This heads for a Classical-style position, but with White\'s knight already on f3 it is a known trap: after 4.Nxe4 Bf5? 5.Ng3 Bg6? 6.h4 h6 7.Ne5! Bh7 8.Qh5 White is close to winning. Against the Two Knights, pin the f3-knight instead.',
+      dxe4: 'Taking is playable in itself (if you follow up with 4...Nf6), but the habit it leads to is dangerous: the Classical recipe 4.Nxe4 Bf5? is a known trap with the knight already on f3 - 5.Ng3 Bg6? 6.h4 h6 7.Ne5! Bh7 8.Qh5 and White is close to winning. Keep it simple and pin the f3-knight instead.',
     },
     'e4 c6 Nf3 d5 Nc3': {
-      dxe4: 'With White\'s knight already on f3 the Classical setup is a known trap: 4.Nxe4 Bf5? 5.Ng3 Bg6? 6.h4 h6 7.Ne5! Bh7 8.Qh5 and White is close to winning. Pin the f3-knight instead.',
+      dxe4: 'Taking is playable in itself (if you follow up with 4...Nf6), but the habit it leads to is dangerous: the Classical recipe 4.Nxe4 Bf5? is a known trap with the knight already on f3 - 5.Ng3 Bg6? 6.h4 h6 7.Ne5! Bh7 8.Qh5 and White is close to winning. Keep it simple and pin the f3-knight instead.',
     },
     'e4 c6 Nc3 d5 Nf3 Bg4 h3': {
       Bh5: 'Runs into 5.exd5 cxd5 6.Bb5+ Nc6 7.g4! Bg6 8.Ne5 and White has a dangerous initiative. This is the one Caro line where giving up the bishop is correct.',

@@ -118,7 +118,11 @@ details p { margin-top: .3rem; font-size: .92rem; }
 .hint { background: var(--panel); border-left: 3px solid var(--amber); padding: .5rem .7rem; border-radius: 0 8px 8px 0; }
 .note.personal { color: var(--amber); font-size: .88rem; }
 cg-board { border-radius: 0; }
-coords { font-size: 9px; }
+.cg-wrap coords { font-size: 10px; font-weight: 700; color: rgba(0, 0, 0, .55); opacity: 1; }
+.cg-wrap coords.ranks { left: 2px; top: 1px; width: 12px; }
+.cg-wrap coords.ranks coord { transform: none; }
+.cg-wrap coords.files { left: 0; bottom: 0; height: 13px; text-align: right; text-transform: lowercase; }
+.cg-wrap coords.files coord { padding-right: 3px; }
 
 @media (min-width: 700px) {
   .board { border-radius: 6px; overflow: hidden; }

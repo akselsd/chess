@@ -19,7 +19,7 @@ const GAMBIT = [...START,
 const D5 = [...GAMBIT,
   ['d5', 'The only good reply: Black counter-attacks in the centre.'],
   ['fxe5',
-    'Take this pawn first: it attacks the f6-knight, so Black has no time for ...dxe4. (4.exd5? e4! would give Black a great game.)',
+    'Take this pawn first: it attacks the f6-knight, so Black has no time for ...dxe4. (After 4.exd5 Black gets easy play with 4...Nxd5 or 4...e4.)',
     'Two captures are possible. One of them comes with tempo.'],
   ['Nxe4', 'Forced, and the knight looks strong here. Our job for the next few moves is to challenge it.'],
   ['Qf3',
@@ -66,7 +66,7 @@ export default {
       moves: [...D5,
         ['Nc6', 'The best defence: Black develops and hits e5, ignoring the threat to the knight for a moment.'],
         ['Bb5',
-          'Pin the knight that attacks e5. Careful: 6.Nxe4? Nd4! hits the queen and c2 and is good for Black.',
+          'Pin the knight that attacks e5. Careful: 6.Nxe4?! Nd4! hits the queen and c2, and Black takes over the initiative.',
           'Taking on e4 runs into ...Nd4. Instead, neutralise the piece that attacks e5.'],
         'Nxc3',
         ['dxc3', 'This time recapture with the d-pawn: it opens the c1-bishop and the d-file, and development matters more than the centre because the queens are about to come off.', 'Recapture in the way that opens lines for your pieces.'],
@@ -272,7 +272,7 @@ export default {
       Nf3: 'That is the Four Knights/Petroff - solid, but you give up the f4 idea that makes the Vienna dangerous.',
     },
     'e4 e5 Nc3 Nf6 f4 d5': {
-      exd5: 'Now 4...e4! (or 4...Nxd5) gives Black a great game: your f4 pawn just looks silly. Take the pawn that attacks the knight.',
+      exd5: 'Not terrible, but it lets Black off lightly: 4...Nxd5 or 4...e4 and your f4 pawn has nothing to do. Taking the other pawn gains a tempo on the knight.',
       d3: 'Too passive: 4...exf4 and Black is simply comfortable. Take on e5 with tempo.',
     },
     'e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4': {
@@ -280,7 +280,7 @@ export default {
       d3: 'A real line, but after 5...Nxc3 6.bxc3 d4! Black is very comfortable. The queen move asks harder questions.',
     },
     'e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nc6': {
-      Nxe4: 'A well-known trap: 6...Nd4! hits your queen and c2, and after the queen moves ...dxe4 leaves Black on top.',
+      Nxe4: 'A well-known trick: 6...Nd4! hits your queen and c2, and after the queen moves ...dxe4 gives Black the more comfortable game.',
     },
     'e4 e5 Nc3 Nf6 f4 exf4': {
       Nf3: 'This lets Black off the hook - 4...d5! and it is a decent King\'s Gambit for them. Punish the knight on f6 directly.',

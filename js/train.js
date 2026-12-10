@@ -250,7 +250,7 @@ export function startSession(root, { title, items, line = null, onExit }) {
     }
 
     const last = idx === queue.length - 1;
-    const when = result === 'again' ? 'coming back later this session'
+    const when = result === 'again' ? (line ? 'added to your reviews' : 'coming back later this session')
       : result === 'learned' ? '' : `next review ${srs.nextReview(cur.key)}`;
     panel.innerHTML = `
       <div class="tag ${result === 'again' ? 'bad' : 'ok'}">${result === 'again' ? 'Now you know' : result === 'learned' ? 'Got it' : 'Correct'}</div>
