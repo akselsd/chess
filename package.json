@@ -1,0 +1,17 @@
+{
+  "name": "opening-trainer",
+  "private": true,
+  "type": "module",
+  "description": "Spaced-repetition opening trainer (static site). Dev dependencies are only needed to rebuild the data.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "build:quick": "node tools/build.mjs --no-engine",
+    "explore": "node tools/explore.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "chess.js": "^1.4.0",
+    "chessground": "^9.2.1",
+    "stockfish": "^19.0.2"
+  }
+}
